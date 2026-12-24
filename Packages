@@ -1,15 +1,15 @@
 Package: nl.kiosk777381.kiosk
 Name: iPad Kiosk
-Version: 1.2.0
+Version: 1.3.0
 Architecture: iphoneos-arm
 Depends: mobilesubstrate
 Description: Toont een webpagina volledig scherm. Bediening op poort 8080, ook als de iPad vergrendeld is.
 Maintainer: iPad Kiosk
 Author: iPad Kiosk
 Section: Utilities
-Filename: debs/nl.kiosk777381.kiosk_1.2.0_iphoneos-arm.deb
-Size: 49930
-MD5sum: a43f17d0683e25e17914465a829b10cb
-SHA1: 898a823fb52e1f6ef79982c0a9588d46efcbdd9c
-SHA256: 6cc5411edfff51518a2874ee5dea5aaa3aa643d044bdee8400438d9e03ccdc99
+Filename: debs/nl.kiosk777381.kiosk_1.3.0_iphoneos-arm.deb
+Size: 61374
+MD5sum: 6e0940b883f9661bd43505a8b5747301
+SHA1: bb96c03d0afecd81016e95479a443b3cba268032
+SHA256: e57f33334ac818edefb3489e2a59819e183fbad107563c93311a017b7776f2b9
 
