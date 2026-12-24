@@ -1,0 +1,8 @@
+Origin: iPad Kiosk
+Label: iPad Kiosk
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Repository voor de iPad Kiosk-app

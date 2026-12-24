@@ -1,0 +1,14 @@
+Package: nl.kiosk777381.kiosk
+Name: iPad Kiosk
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Toont een webpagina volledig scherm met bediening op poort 8080.
+Maintainer: iPad Kiosk
+Author: iPad Kiosk
+Section: Utilities
+Filename: debs/nl.kiosk777381.kiosk_1.0_iphoneos-arm.deb
+Size: 36150
+MD5sum: b43da7d2eabc05a2fae4e20618a1b364
+SHA1: 7084d7f0f65f010bf8f00919d2b517a0c9d75d5c
+SHA256: b811c94b43d0ccb005ed72adc5b74e2dc7541f43783724c900a24c0f25d3b8b3
+
